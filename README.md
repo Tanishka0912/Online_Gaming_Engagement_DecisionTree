@@ -1,13 +1,12 @@
-# Online_Gaming_Engagement_DecisionTree
-# 🎮 Online Gaming Player Engagement Prediction | Decision Tree Classifier
+#  Online Gaming Player Engagement Prediction | Decision Tree Classifier
 
-## 📌 Project Overview
+##  Project Overview
 
 This project focuses on predicting online gaming player engagement levels using machine learning. A Decision Tree Classifier is developed to classify players into three engagement categories: **High, Medium, and Low**, based on their demographics and gameplay behavior.
 
 The objective is to understand player engagement patterns and help gaming platforms identify players with low engagement, improve player retention, and make data-driven decisions.
 
-## 🎯 Problem Statement
+##  Problem Statement
 
 Online gaming platforms aim to retain players and maintain their engagement. Understanding player behavior can help identify players who may be losing interest in a game.
 
@@ -18,7 +17,7 @@ This project uses a **Multiclass Classification** approach to predict player eng
 - Medium
 - Low
 
-## 📂 Dataset Description
+##  Dataset Description
 
 The dataset contains player demographics and gameplay-related information.
 
@@ -51,7 +50,7 @@ Key features include:
 - Scikit-learn – Machine learning and model evaluation
 - Joblib – Model serialization
 
-## 🔍 Project Workflow
+##  Project Workflow
 
 ### 1. Data Loading & Understanding
 - Loaded the dataset using Pandas.
@@ -114,7 +113,7 @@ Evaluation metrics:
 - Saved the trained pipeline using Joblib.
 - Loaded the saved model and demonstrated prediction on a new player record.
 
-## 📊 Model Evaluation
+##  Model Evaluation
 
 The models were evaluated using:
 
@@ -127,7 +126,7 @@ The models were evaluated using:
 | Macro F1-score | Evaluates performance equally across all engagement classes |
 | Confusion Matrix | Shows correct and incorrect class predictions |
 
-## 💡 Key Learnings
+##  Key Learnings
 
 - Understanding player engagement through exploratory data analysis.
 - Implementing multiclass classification using Decision Trees.
@@ -137,14 +136,14 @@ The models were evaluated using:
 - Comparing models using multiple evaluation metrics.
 - Building and saving reusable machine learning pipelines.
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Experiment with Random Forest and Gradient Boosting classifiers.
 - Explore class-weight adjustments or resampling techniques if class imbalance is present.
 - Apply SHAP for better model interpretability.
 - Monitor model performance as player behavior changes over time.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Online-Gaming-Engagement-Prediction/
@@ -158,4 +157,3 @@ Online-Gaming-Engagement-Prediction/
 
 ---
 
-*This project was developed as part of my hands-on learning in Machine Learning and Data Science.*
